@@ -9,3 +9,4 @@ Photos:
 
 Video:
 - video/hero.mp4: https://www.pexels.com/video/drone-footage-of-nashville-courthouse-11221231/ — real drone aerial of a courthouse (Pexels License, free commercial use). Frame-inspected and verified: actual courthouse building and grounds, real footage, not CGI. H.264 1280x720, faststart enabled, <8MB.
+- photo3.jpg — Pexels photo 5669602 (Pexels License), replaced Jan 1, 2027 quarterly photo audit.
